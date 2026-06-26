@@ -1,4 +1,4 @@
-# IPL Match Analysis & Score Predictor (2024)
+# IPL Match Analysis & Score Predictor (2024-25)
 
 A comprehensive data analysis and machine learning project focused on the Indian Premier League (IPL) match data. This repository features Exploratory Data Analysis (EDA), data visualization, statistical summaries, and a Machine Learning model to predict second innings scores based on first innings scores.
 
